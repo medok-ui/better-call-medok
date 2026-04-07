@@ -1,0 +1,38 @@
+<footer [formGroup]="form" (ngSubmit)="onSubmit()" class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <form class="contact-form">
+        <h2 class="contact-form-title">{{ contacts().email }}</h2>
+        <input
+          formControlName="name"
+          class="input-name"
+          type="text"
+          placeholder="Your Name (Use an Alias if needed)"
+        />
+        <textarea
+          formControlName="situation"
+          class="textarea"
+          placeholder="Tell me everything. Latin letters only, min. 60 characters."
+        ></textarea>
+        @if (isSubmitted()) {
+          <p class="success">Your request has been sent! We will contact you.</p>
+        }
+        <button class="send-btn">Send sos</button>
+      </form>
+      <div class="contact-form-address">
+        <div class="address-card">
+          <h5 class="address-title">Our Office</h5>
+          <a class="address-link" [href]="contacts().locationLink" target="_blank">{{
+            contacts().address
+          }}</a>
+
+          <span class="address-path">Behind the nail salon</span>
+        </div>
+      </div>
+    </div>
+    <p class="footer-text">
+      © 2026 Medok Jesus & Associates. No warranties expressed or implied. If you're a cop, you have
+      to tell me.
+    </p>
+  </div>
+</footer>

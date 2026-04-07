@@ -1,0 +1,10 @@
+<section id="testimonials" class="testimonials-section">
+  <div class="container">
+    <h2 class="testimonials-title">Words from the "Innocent"</h2>
+    <div class="testimonials-grid">
+      @for (item of testimonials(); track item) {
+        <app-testimonial-card [testimonial]="item" />
+      }
+    </div>
+  </div>
+</section>

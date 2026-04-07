@@ -1,0 +1,68 @@
+.faq-section {
+  padding: 96px;
+  background-color: #111114;
+}
+
+.faq-title {
+  font-family: 'Integral CF', sans-serif;
+
+  text-align: center;
+  color: #e5e7eb;
+  font-size: 36px;
+  text-transform: uppercase;
+  line-height: 40px;
+
+  margin-bottom: 48px;
+}
+.faq-title-yellow {
+  color: #eab308;
+}
+
+.faq-card-grid {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 1024px) {
+  .faq-section {
+    padding: 72px 24px;
+  }
+
+  .faq-title {
+    font-size: 28px;
+    line-height: 32px;
+    margin-bottom: 40px;
+  }
+
+  .faq-card-grid {
+    gap: 20px;
+  }
+
+  .faq-card-grid app-faq-card {
+    flex: 0 0 calc(50% - 10px);
+  }
+}
+
+@media (max-width: 640px) {
+  .faq-section {
+    padding: 56px 16px;
+  }
+
+  .faq-title {
+    font-size: 22px;
+    line-height: 28px;
+    margin-bottom: 32px;
+  }
+
+  .faq-card-grid {
+    gap: 16px;
+  }
+
+  .faq-card-grid app-faq-card {
+    flex: 0 0 100%;
+    width: 100%;
+  }
+}

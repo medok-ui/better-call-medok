@@ -1,0 +1,70 @@
+.practice-section {
+  padding: 96px 0;
+}
+
+.practice-title {
+  font-family: 'Integral CF', sans-serif;
+  text-align: center;
+  font-size: 48px;
+  color: #e5e7eb;
+  line-height: 40px;
+
+  margin-bottom: 64px;
+}
+
+.yellow-text {
+  color: #eab308;
+}
+
+.cards-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 11px;
+  align-items: center;
+}
+
+@media (max-width: 1024px) {
+  .practice-section {
+    padding: 80px 24px;
+  }
+
+  .practice-title {
+    font-size: 36px;
+    line-height: 38px;
+    margin-bottom: 48px;
+  }
+
+  .cards-grid {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+  }
+
+  .cards-grid app-service-card {
+    flex: 0 0 calc(50% - 12px);
+  }
+}
+
+@media (max-width: 640px) {
+  .practice-section {
+    padding: 64px 16px;
+  }
+
+  .practice-title {
+    font-size: 28px;
+    line-height: 32px;
+    margin-bottom: 32px;
+  }
+
+  .cards-grid {
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .cards-grid app-service-card {
+    flex: 0 0 100%;
+    width: 100%;
+  }
+}

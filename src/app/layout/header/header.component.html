@@ -1,0 +1,21 @@
+<header class="header">
+  <div class="header-container">
+    <div class="header-right">
+      <div class="logo">BETTER CALL <span class="logo-white">MEDOK!</span></div>
+    </div>
+    <div class="header-left">
+      <nav>
+        <ul class="header-links">
+          @for (link of navLinks(); track link.label) {
+            <li>
+              <a class="header-link" [href]="link.path">
+                {{ link.label }}
+              </a>
+            </li>
+          }
+        </ul>
+      </nav>
+      <a [href]="contacts().telegram" target="_blank" class="header-btn">KILL THE RED CODE</a>
+    </div>
+  </div>
+</header>

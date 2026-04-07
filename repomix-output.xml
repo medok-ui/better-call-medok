@@ -1,0 +1,2514 @@
+This file is a merged representation of the entire codebase, combined into a single document by Repomix.
+
+<file_summary>
+This section contains a summary of this file.
+
+<purpose>
+This file contains a packed representation of the entire repository's contents.
+It is designed to be easily consumable by AI systems for analysis, code review,
+or other automated processes.
+</purpose>
+
+<file_format>
+The content is organized as follows:
+1. This summary section
+2. Repository information
+3. Directory structure
+4. Repository files (if enabled)
+5. Multiple file entries, each consisting of:
+  - File path as an attribute
+  - Full contents of the file
+</file_format>
+
+<usage_guidelines>
+- This file should be treated as read-only. Any changes should be made to the
+  original repository files, not this packed version.
+- When processing this file, use the file path to distinguish
+  between different files in the repository.
+- Be aware that this file may contain sensitive information. Handle it with
+  the same level of security as you would the original repository.
+</usage_guidelines>
+
+<notes>
+- Some files may have been excluded based on .gitignore rules and Repomix's configuration
+- Binary files are not included in this packed representation. Please refer to the Repository Structure section for a complete list of file paths, including binary files
+- Files matching patterns in .gitignore are excluded
+- Files matching default ignore patterns are excluded
+- Files are sorted by Git change count (files with more changes are at the bottom)
+</notes>
+
+</file_summary>
+
+<directory_structure>
+.firebase/hosting.ZGlzdFxiZXR0ZXItY2FsbC1tZWRva1xicm93c2Vy.cache
+.firebaserc
+.gitignore
+angular.json
+eslint.config.js
+firebase.json
+package.json
+public/assets/fonts/DMSans-Regular.woff2
+public/assets/fonts/IntegralCF-Bold.woff2
+public/assets/fonts/Montserrat-Italic.woff2
+public/assets/fonts/Montserrat-Medium.woff2
+public/assets/fonts/Montserrat-SemiBold.woff2
+public/assets/fonts/Satoshi-Medium.woff2
+public/assets/images/backgrounds/background-hero.png
+public/assets/images/map.png
+public/assets/images/medok.jpg
+public/favicon.ico
+README.md
+src/_fonts.scss
+src/_reset.scss
+src/.editorconfig
+src/app/app.config.server.ts
+src/app/app.config.ts
+src/app/app.html
+src/app/app.routes.server.ts
+src/app/app.routes.ts
+src/app/app.scss
+src/app/app.spec.ts
+src/app/app.ts
+src/app/core/constants/contact.constants.ts
+src/app/core/constants/landing.data.ts
+src/app/features/about/about.component.html
+src/app/features/about/about.component.scss
+src/app/features/about/about.component.ts
+src/app/features/faq/faq.component.html
+src/app/features/faq/faq.component.scss
+src/app/features/faq/faq.component.ts
+src/app/features/hero/hero.component.html
+src/app/features/hero/hero.component.scss
+src/app/features/hero/hero.component.ts
+src/app/features/practice-areas/practice-areas.component.html
+src/app/features/practice-areas/practice-areas.component.scss
+src/app/features/practice-areas/practice-areas.component.ts
+src/app/features/testimonials/testimonials.component.html
+src/app/features/testimonials/testimonials.component.scss
+src/app/features/testimonials/testimonials.component.ts
+src/app/layout/footer/footer.component.html
+src/app/layout/footer/footer.component.scss
+src/app/layout/footer/footer.component.ts
+src/app/layout/header/header.component.html
+src/app/layout/header/header.component.scss
+src/app/layout/header/header.component.ts
+src/app/shared/components/faq-card/faq-card.component.html
+src/app/shared/components/faq-card/faq-card.component.scss
+src/app/shared/components/faq-card/faq-card.component.ts
+src/app/shared/components/service-card/service-card.component.html
+src/app/shared/components/service-card/service-card.component.scss
+src/app/shared/components/service-card/service-card.component.ts
+src/app/shared/components/testimonial-card/testimonial-card.component.html
+src/app/shared/components/testimonial-card/testimonial-card.component.scss
+src/app/shared/components/testimonial-card/testimonial-card.component.ts
+src/app/shared/interfaces/landing.interface.ts
+src/index.html
+src/main.server.ts
+src/main.ts
+src/server.ts
+src/styles.scss
+tsconfig.app.json
+tsconfig.json
+tsconfig.spec.json
+</directory_structure>
+
+<files>
+This section contains the contents of the repository's files.
+
+<file path=".firebase/hosting.ZGlzdFxiZXR0ZXItY2FsbC1tZWRva1xicm93c2Vy.cache">
+favicon.ico,1775421344730,b9de1da0923e22f7e2859aa337e6d566815257ab8c8648096455dc59194ebf09
+assets/images/medok.jpg,1775402430525,5389792ffe12192d351adf2ba4cb779665b24af12f66aaa74932577894b2bf28
+assets/images/map.png,1775573405559,aac49227fed0bd4e48b8d4c551813fcbbf74796efebb09ed1248a9ca6d6d4a90
+assets/images/backgrounds/background-hero.png,1775354494521,c22fdbb39205bc135bc595b2aba803ab87fe3c7f2e970650b2e85b4e68e5ac31
+assets/fonts/Satoshi-Medium.woff2,1775350408669,e2c7a911d6c588009c89821b7568b75dfa8c4505e1c5012f97c23d0b811b5990
+assets/fonts/Montserrat-SemiBold.woff2,1775351962476,a7aaff04322704a4e43dc75c17e470a259ad9d4de52b05518fe0814be2ea36a3
+assets/fonts/Montserrat-Medium.woff2,1775351954684,b53017900279ded82c1e9e6162e5abf7ec04c20664ec296caf53b37f29f27a9e
+assets/fonts/Montserrat-Italic.woff2,1775351947646,50e5aa20c8b2b4d7ad5aac63c266b46a5ddf4472aa1be97ac7031759890ebb55
+assets/fonts/IntegralCF-Bold.woff2,1775350513719,0e32d00245ca7a19eb4c3d0cd15458cf8b34a9536b567ab18983f136a0f9bf09
+assets/fonts/DMSans-Regular.woff2,1775350618571,bc1f932746c4e1c917739e8fe87c9a9e3200c3a0fad8f5bc507aab3853296bd7
+styles-2R72ZTIL.css,1775581772666,b5c7909ddedad687d5f10826174ca99222f788dc0589fe19b632768fb103bbf8
+index.csr.html,1775581772666,db4a771ef86ecc69db98b34957d469cfea04eda4baa1b24bde934ba1571e52e4
+index.html,1775581772666,f8d366f7618e33ca43e4bad1f010a70896212f9066ecf4931e7d0f6e8e1ae941
+main-NX35F2OU.js,1775581772666,f1534a1e162486a55dd10f50fded6920afc89720931a92c7dc5942fbf45a33e5
+</file>
+
+<file path=".firebaserc">
+{
+  "projects": {
+    "default": "better-call-medok"
+  }
+}
+</file>
+
+<file path="eslint.config.js">
+import tseslint from '@typescript-eslint/eslint-plugin';
+import tsparser from '@typescript-eslint/parser';
+
+export default [
+  {
+    files: ['**/*.ts'],
+    languageOptions: {
+      parser: tsparser,
+    },
+    plugins: {
+      '@typescript-eslint': tseslint,
+    },
+    rules: {
+      '@typescript-eslint/explicit-member-accessibility': [
+        'error',
+        {
+          accessibility: 'explicit',
+          overrides: {
+            constructors: 'no-public',
+          },
+        },
+      ],
+      '@typescript-eslint/explicit-function-return-type': 'error',
+    },
+  },
+];
+</file>
+
+<file path="firebase.json">
+{
+  "hosting": {
+    "public": "dist/better-call-medok/browser",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
+</file>
+
+<file path="src/_fonts.scss">
+@font-face {
+  font-family: 'Satoshi';
+  src: url('/assets/fonts/Satoshi-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'DM Sans';
+  src: url('/assets/fonts/DMSans-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Integral CF';
+  src: url('/assets/fonts/IntegralCF-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Montserrat';
+  src: url('/assets/fonts/Montserrat-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Montserrat';
+  src: url('/assets/fonts/Montserrat-SemiBold.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Montserrat';
+  src: url('/assets/fonts/Montserrat-Italic.woff2') format('woff2');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+</file>
+
+<file path="src/_reset.scss">
+/* Reset and base styles  */
+* {
+  padding: 0px;
+  margin: 0px;
+  border: none;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Links */
+
+a,
+a:link,
+a:visited {
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: none;
+}
+
+/* Common */
+
+aside,
+nav,
+footer,
+header,
+section,
+main {
+  display: block;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+ul,
+ul li {
+  list-style: none;
+}
+
+img {
+  vertical-align: top;
+}
+
+img,
+svg {
+  max-width: 100%;
+  height: auto;
+}
+
+address {
+  font-style: normal;
+}
+
+/* Form */
+
+input,
+textarea,
+button,
+select {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+  background-color: transparent;
+}
+
+input::-ms-clear {
+  display: none;
+}
+
+button,
+input[type='submit'] {
+  display: inline-block;
+  box-shadow: none;
+  background-color: transparent;
+  background: none;
+  cursor: pointer;
+}
+
+input:focus,
+input:active,
+button:focus,
+button:active {
+  outline: none;
+}
+
+button::-moz-focus-inner {
+  padding: 0;
+  border: 0;
+}
+
+label {
+  cursor: pointer;
+}
+
+legend {
+  display: block;
+}
+
+input[type='file'] {
+  max-width: 100%;
+}
+</file>
+
+<file path="src/.editorconfig">
+# Editor configuration, see https://editorconfig.org
+root = true
+
+[*]
+charset = utf-8
+indent_style = space
+indent_size = 2
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+[*.ts]
+quote_type = single
+ij_typescript_use_double_quotes = false
+
+[*.md]
+max_line_length = off
+trim_trailing_whitespace = false
+</file>
+
+<file path="src/app/core/constants/contact.constants.ts">
+import { IContactData } from '../../shared/interfaces/landing.interface';
+
+export const CONTACT_INFO: IContactData = {
+  telegram: 'https://t.me/MedokDev',
+  telegramDisplay: 'MedokDev',
+
+  address: 'Saransk, Mordovia, 430005',
+
+  email: 'jesusmedok@gmail.com',
+
+  locationLink: 'https://share.google/DG70jRoUWHS5Sv0DZ',
+};
+</file>
+
+<file path="src/app/core/constants/landing.data.ts">
+import {
+  IFaqItem,
+  INavLink,
+  IServiceItem,
+  ITestimonialItem,
+} from '../../shared/interfaces/landing.interface';
+
+export const NAV_LINKS: INavLink[] = [
+  { label: 'The Man', path: '#about' },
+  { label: 'Services', path: '#practice' },
+  { label: 'Friends', path: '#testimonials' },
+  { label: 'Truth', path: '#faq' },
+];
+
+export const SERVICES: IServiceItem[] = [
+  {
+    title: 'Code Laundering',
+    icon: 'fas fa-money-bill-1-wave',
+    description:
+      'Need to make that "legacy" spaghetti look like clean architecture? Let\'s clean it up.',
+    // Перевод: «Нужно превратить легаси-спагетти в чистую архитектуру? Давайте его "отмоем".»
+  },
+  {
+    title: 'Bug Defense',
+    icon: 'fas fa-gavel',
+    description:
+      "Caught red-handed with a broken build? I'm the guy who sees the fix in the logs. Let's talk deployment.",
+    // Перевод: «Поймали с поличным на сломанном билде? Я тот, кто видит фикс в логах. Поговорим о деплое.»
+  },
+  {
+    title: 'DUI (Design Under Influence)',
+    icon: 'fas fa-beer-mug-empty',
+    description:
+      "Site looks like it was designed while impaired? I'll find the CSS that gets your UI back on track.",
+    // Перевод: «Сайт выглядит так, будто дизайн рисовали "подшофе"? Я найду тот CSS, который вернет ваш UI в строй.»
+  },
+  {
+    title: 'Publicity Stunts',
+    icon: 'fas fa-bullhorn',
+    description:
+      'Need your landing page to be the talk of the town? I know exactly which animations to "fall" for.',
+    // Перевод: «Нужно, чтобы о вашем лендинге говорил весь город? Я точно знаю, в какие анимации стоит влюбиться.»
+  },
+];
+
+export const TESTIMONIALS: ITestimonialItem[] = [
+  {
+    text: 'Medok is the best. He got me out of a production crash where even the Senior Devs thought we were doomed. Highly recommended!',
+    author: 'Huell Babineaux',
+    // Перевод: Медок лучший. Он вытащил меня из такого падения продакшена, где даже сеньоры думали, что нам конец. Очень рекомендую!
+  },
+  {
+    text: "A 'criminal' developer in every sense of the word. He understands the business logic. He gets things done.",
+    author: 'Ignacio Varga',
+    // Перевод: «Преступный» разработчик в лучшем смысле этого слова. Он понимает бизнес-логику. Он просто делает результат.
+  },
+  {
+    text: "I was facing a 20-day deadline for a simple 'misunderstanding' with an Angular signal. Medok made it disappear in a day. Magic!",
+    author: "Brandon 'Badger' Mayhew",
+    // Перевод: Мне грозил 20-дневный дедлайн из-за простого «недопонимания» с Angular-сигналом. Медок разрулил всё за день. Магия!
+  },
+  {
+    text: "When the bugs are at your door, you don't need a developer. You need a 'developer'. Medok is that guy.",
+    author: 'Jesse Pinkman',
+    // Перевод: Когда баги ломятся к тебе в дверь, тебе не нужен просто программист. Тебе нужен «программист». Медок — именно такой парень.
+  },
+];
+
+export const FAQ_ITEMS: IFaqItem[] = [
+  {
+    question: 'AM I IN TROUBLE?',
+    answer: '"Only if your site is still running on jQuery. Let’s modernize that legacy code before it’s too late."',
+    // Перевод: Только если ваш сайт все еще на jQuery. Давайте осовременим этот легаси-код, пока не поздно.
+  },
+  {
+    question: 'HOW MUCH DOES IT COST?',
+    answer: '"Can you really put a price on a pixel-perfect UI? (Yes, and I accept bank transfers, crypto, or caffeine)."',
+    // Перевод: Можно ли оценить пиксельно-идеальный интерфейс? (Да, и я принимаю переводы, крипту или кофеин).
+  },
+  {
+    question: 'IS THIS CONFIDENTIAL?',
+    answer: '"Developer-client privilege is my middle name. Your messy source code is safe with me. No leaks, guaranteed."',
+    // Перевод: «Разработчик-клиентская тайна» — моё второе имя. Ваш «грязный» исходный код в безопасности со мной. Никаких утечек, гарантирую.
+  },
+  {
+    question: 'WHY ANGULAR?',
+    answer: '"Because you don’t need a simple framework. You need a powerhouse that handles complexity like a pro. That’s why."',
+    // Перевод: Потому что вам нужен не просто фреймворк. Вам нужна мощь, которая справляется со сложностью как профи. Вот почему.
+  },
+  {
+    question: 'CAN YOU FIX MY BUG?',
+    answer: '"I don’t just fix bugs. I eliminate them. If I can’t find the issue in your console, it doesn’t exist."',
+    // Перевод: Я не просто исправляю баги. Я их ликвидирую. Если я не нашел ошибку в вашей консоли — значит, её не существует.
+  },
+  {
+    question: 'WHAT IF I NEED IT YESTERDAY?',
+    answer: '"Then you’ve definitely called the right guy. Speed is my specialty. Quality is my obsession. Better call Medok!"',
+    // Перевод: Тогда вы точно позвонили по адресу. Скорость — моя специальность. Качество — моя одержимость. Лучше звоните Медоку!
+  }
+];
+</file>
+
+<file path="src/app/features/about/about.component.html">
+<section id="about" class="about-section">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-left">
+        <img src="assets/images/medok.jpg" alt="Medok" />
+      </div>
+      <div class="about-right">
+        <h3 class="about-title">BUG-FREE ZONE! (NO EXCEPTIONS)</h3>
+        <p class="about-text">
+          Hi, I'm Medok. Is your console bleeding red? Your previous dev says it's "unfixable", but
+          I say he’s wrong. I believe that every div can be centered and every API can be tamed. I
+          don’t just write code; I rewrite your future!
+        </p>
+        <div class="about-quote">
+          "I don't follow the documentation. I make the documentation follow ME."
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</file>
+
+<file path="src/app/features/about/about.component.scss">
+.about-section {
+  font-family: 'Integral CF', sans-serif;
+
+  background-color: #111114;
+  padding: 96px 0 96px 0;
+}
+
+.about-grid {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.about-left {
+  padding: 5px;
+  border: 2px solid #d4af37;
+  box-shadow: 0 0 15px rgba(212, 175, 55, 0.3);
+}
+
+.about-right {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+
+  max-width: 550px;
+}
+
+.about-title {
+  color: #eab308;
+  font-size: 36px;
+}
+.about-text {
+  font-family: 'Satoshi', sans-serif;
+  color: #9ca3af;
+  font-size: 18px;
+  font-weight: 400;
+}
+.about-quote {
+  border-left: 3px solid #d4af37;
+  padding-left: 10px;
+
+  color: #fef08a;
+  font-size: 16px;
+}
+
+@media (max-width: 1024px) {
+  .about-section {
+    padding: 60px 20px;
+  }
+  .about-grid {
+    gap: 40px;
+  }
+  .about-title {
+    font-size: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .about-grid {
+    flex-direction: column;
+    text-align: center;
+    gap: 32px;
+  }
+  .about-left {
+    max-width: 400px;
+    margin: 0 auto;
+  }
+  .about-right {
+    max-width: 100%;
+    align-items: center;
+  }
+  .about-quote {
+    border-left: none;
+    border-top: 3px solid #d4af37;
+    padding-left: 0;
+    padding-top: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-section {
+    padding: 40px 15px;
+  }
+  .about-title {
+    font-size: 24px;
+  }
+  .about-text {
+    font-size: 16px;
+  }
+  .about-left {
+    width: 100%;
+  }
+  .about-left img {
+    width: 100%;
+    height: auto;
+  }
+}
+</file>
+
+<file path="src/app/features/about/about.component.ts">
+import { ChangeDetectionStrategy, Component } from '@angular/core';
+
+@Component({
+  selector: 'app-about',
+  imports: [],
+  templateUrl: './about.component.html',
+  styleUrl: './about.component.scss',
+  changeDetection: ChangeDetectionStrategy.OnPush,
+})
+export class AboutComponent {
+
+}
+</file>
+
+<file path="src/app/features/faq/faq.component.html">
+<section id="faq" class="faq-section">
+  <div class="container">
+    <h2 class="faq-title">Ask the <span class="faq-title-yellow">Expert</span></h2>
+
+    <div class="faq-card-grid">
+      @for (faqItem of faqItems(); track faqItem) {
+        <app-faq-card [faqItem]="faqItem" />
+      }
+    </div>
+  </div>
+</section>
+</file>
+
+<file path="src/app/features/faq/faq.component.scss">
+.faq-section {
+  padding: 96px;
+  background-color: #111114;
+}
+
+.faq-title {
+  font-family: 'Integral CF', sans-serif;
+
+  text-align: center;
+  color: #e5e7eb;
+  font-size: 36px;
+  text-transform: uppercase;
+  line-height: 40px;
+
+  margin-bottom: 48px;
+}
+.faq-title-yellow {
+  color: #eab308;
+}
+
+.faq-card-grid {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 1024px) {
+  .faq-section {
+    padding: 72px 24px;
+  }
+
+  .faq-title {
+    font-size: 28px;
+    line-height: 32px;
+    margin-bottom: 40px;
+  }
+
+  .faq-card-grid {
+    gap: 20px;
+  }
+
+  .faq-card-grid app-faq-card {
+    flex: 0 0 calc(50% - 10px);
+  }
+}
+
+@media (max-width: 640px) {
+  .faq-section {
+    padding: 56px 16px;
+  }
+
+  .faq-title {
+    font-size: 22px;
+    line-height: 28px;
+    margin-bottom: 32px;
+  }
+
+  .faq-card-grid {
+    gap: 16px;
+  }
+
+  .faq-card-grid app-faq-card {
+    flex: 0 0 100%;
+    width: 100%;
+  }
+}
+</file>
+
+<file path="src/app/features/faq/faq.component.ts">
+import { ChangeDetectionStrategy, Component, signal } from '@angular/core';
+import { FAQ_ITEMS } from '../../core/constants/landing.data';
+import { FaqCardComponent } from '../../shared/components/faq-card/faq-card.component';
+import { IFaqItem } from '../../shared/interfaces/landing.interface';
+
+@Component({
+  selector: 'app-faq',
+  imports: [FaqCardComponent],
+  templateUrl: './faq.component.html',
+  styleUrl: './faq.component.scss',
+  changeDetection: ChangeDetectionStrategy.OnPush,
+})
+export class FaqComponent {
+  public faqItems = signal<IFaqItem[]>(FAQ_ITEMS);
+}
+</file>
+
+<file path="src/app/features/hero/hero.component.html">
+<section class="hero-section">
+  <div class="container">
+    <div class="hero-content">
+      <h1 class="hero-title">BETTER CALL MEDOK!</h1>
+      <span class="hero-subtitle"
+        >Stop hiring just 'coders'. Hire a Front-End Expert. Better Call Medok!</span
+      >
+      <a class="telegram-btn" [href]="contacts().telegram" target="_blank">
+        <i class="fab fa-telegram"></i>
+        {{ contacts().telegramDisplay }}
+      </a>
+    </div>
+  </div>
+</section>
+</file>
+
+<file path="src/app/features/hero/hero.component.scss">
+.hero-section {
+  font-family: 'Integral CF', sans-serif;
+
+  background:
+    linear-gradient(
+      to bottom,
+      rgba(0, 0, 0, 0.9) 0%,
+      rgba(0, 0, 0, 0.4) 40%,
+      rgba(0, 0, 0, 0.4) 60%,
+      rgba(0, 0, 0, 0.9) 100%
+    ),
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url('/assets/images/backgrounds/background-hero.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+
+  min-height: 100vh;
+  width: 100%;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hero-title {
+  font-style: italic;
+  color: #eab308;
+
+  font-size: 100px;
+  line-height: 1;
+  margin-bottom: 16px;
+}
+
+.hero-subtitle {
+  font-family: 'Satoshi', serif;
+  text-transform: uppercase;
+  color: #fef9c3;
+  font-weight: 600;
+  font-size: 24px;
+  margin-bottom: 32px;
+}
+
+.telegram-btn {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+
+  background-color: #eab308;
+  padding: 24px 48px;
+  border-radius: 50px;
+
+  color: #000;
+  font-size: 30px;
+
+  box-shadow: 0 0 20px rgba(234, 179, 8, 0.4);
+
+  animation: pulse-shake 3s infinite ease-in-out;
+  transition: all 0.3s ease;
+}
+
+.telegram-btn:hover {
+  animation-play-state: paused;
+  transform: scale(1.1);
+  background-color: #fff;
+  box-shadow: 0 0 40px rgba(234, 179, 8, 0.8);
+}
+
+@keyframes pulse-shake {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+    box-shadow: 0 0 35px rgba(234, 179, 8, 0.7);
+  }
+  55% {
+    transform: scale(1.05) rotate(1deg);
+  }
+  60% {
+    transform: scale(1.05) rotate(-1deg);
+  }
+  65% {
+    transform: scale(1.05) rotate(0deg);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@media (max-width: 1280px) {
+  .hero-title {
+    font-size: 80px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .hero-title {
+    font-size: 64px;
+  }
+
+  .hero-subtitle {
+    font-size: 20px;
+  }
+
+  .telegram-btn {
+    font-size: 24px;
+    padding: 20px 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-content {
+    text-align: center;
+    padding: 0 16px;
+  }
+
+  .hero-title {
+    font-size: 48px;
+  }
+
+  .hero-subtitle {
+    font-size: 16px;
+  }
+
+  .telegram-btn {
+    font-size: 18px;
+    padding: 16px 32px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-title {
+    font-size: 36px;
+  }
+
+  .hero-subtitle {
+    font-size: 13px;
+  }
+
+  .telegram-btn {
+    font-size: 14px;
+    padding: 14px 24px;
+  }
+}
+</file>
+
+<file path="src/app/features/hero/hero.component.ts">
+import { ChangeDetectionStrategy, Component, signal } from '@angular/core';
+import { CONTACT_INFO } from '../../core/constants/contact.constants';
+import { IContactData } from '../../shared/interfaces/landing.interface';
+
+@Component({
+  selector: 'app-hero',
+  imports: [],
+  templateUrl: './hero.component.html',
+  styleUrl: './hero.component.scss',
+  changeDetection: ChangeDetectionStrategy.OnPush,
+})
+export class HeroComponent {
+  public readonly contacts = signal<IContactData>(CONTACT_INFO);
+}
+</file>
+
+<file path="src/app/features/practice-areas/practice-areas.component.html">
+<section id="practice" class="practice-section">
+  <div class="container">
+    <h2 class="practice-title">MY <span class="yellow-text">SPECIALTIES</span></h2>
+
+    <div class="cards-grid">
+      @for (item of services(); track item.title) {
+        <app-service-card [data]="item" />
+      }
+    </div>
+  </div>
+</section>
+</file>
+
+<file path="src/app/features/practice-areas/practice-areas.component.scss">
+.practice-section {
+  padding: 96px 0;
+}
+
+.practice-title {
+  font-family: 'Integral CF', sans-serif;
+  text-align: center;
+  font-size: 48px;
+  color: #e5e7eb;
+  line-height: 40px;
+
+  margin-bottom: 64px;
+}
+
+.yellow-text {
+  color: #eab308;
+}
+
+.cards-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 11px;
+  align-items: center;
+}
+
+@media (max-width: 1024px) {
+  .practice-section {
+    padding: 80px 24px;
+  }
+
+  .practice-title {
+    font-size: 36px;
+    line-height: 38px;
+    margin-bottom: 48px;
+  }
+
+  .cards-grid {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+  }
+
+  .cards-grid app-service-card {
+    flex: 0 0 calc(50% - 12px);
+  }
+}
+
+@media (max-width: 640px) {
+  .practice-section {
+    padding: 64px 16px;
+  }
+
+  .practice-title {
+    font-size: 28px;
+    line-height: 32px;
+    margin-bottom: 32px;
+  }
+
+  .cards-grid {
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .cards-grid app-service-card {
+    flex: 0 0 100%;
+    width: 100%;
+  }
+}
+</file>
+
+<file path="src/app/features/practice-areas/practice-areas.component.ts">
+import { ChangeDetectionStrategy, Component, signal } from '@angular/core';
+import { SERVICES } from '../../core/constants/landing.data';
+import { ServiceCardComponent } from '../../shared/components/service-card/service-card.component';
+import { IServiceItem } from '../../shared/interfaces/landing.interface';
+
+@Component({
+  selector: 'app-practice-areas',
+  imports: [ServiceCardComponent],
+  templateUrl: './practice-areas.component.html',
+  styleUrl: './practice-areas.component.scss',
+  changeDetection: ChangeDetectionStrategy.OnPush,
+})
+export class PracticeAreasComponent {
+  public services = signal<IServiceItem[]>(SERVICES);
+}
+</file>
+
+<file path="src/app/features/testimonials/testimonials.component.html">
+<section id="testimonials" class="testimonials-section">
+  <div class="container">
+    <h2 class="testimonials-title">Words from the "Innocent"</h2>
+    <div class="testimonials-grid">
+      @for (item of testimonials(); track item) {
+        <app-testimonial-card [testimonial]="item" />
+      }
+    </div>
+  </div>
+</section>
+</file>
+
+<file path="src/app/features/testimonials/testimonials.component.scss">
+.testimonials-section {
+  padding: 96px;
+  background-color: #eab308;
+}
+
+.testimonials-title {
+  font-family: 'Integral CF', sans-serif;
+
+  color: #000;
+  font-style: italic;
+  text-transform: uppercase;
+  font-size: 36px;
+  line-height: 40px;
+  text-align: center;
+  margin-bottom: 64px;
+}
+
+.testimonials-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 48px;
+}
+
+@media (max-width: 1024px) {
+  .testimonials-section {
+    padding: 72px 24px;
+  }
+
+  .testimonials-title {
+    font-size: 28px;
+    line-height: 32px;
+    margin-bottom: 48px;
+  }
+
+  .testimonials-grid {
+    gap: 32px;
+  }
+
+  .testimonials-grid app-testimonial-card {
+    flex: 0 0 calc(50% - 16px);
+  }
+}
+
+@media (max-width: 640px) {
+  .testimonials-section {
+    padding: 56px 16px;
+  }
+
+  .testimonials-title {
+    font-size: 22px;
+    line-height: 28px;
+    margin-bottom: 32px;
+  }
+
+  .testimonials-grid {
+    gap: 20px;
+  }
+
+  .testimonials-grid app-testimonial-card {
+    flex: 0 0 100%;
+    width: 100%;
+  }
+}
+</file>
+
+<file path="src/app/features/testimonials/testimonials.component.ts">
+import { ChangeDetectionStrategy, Component, signal } from '@angular/core';
+import { TESTIMONIALS } from '../../core/constants/landing.data';
+import { TestimonialCardComponent } from '../../shared/components/testimonial-card/testimonial-card.component';
+import { ITestimonialItem } from '../../shared/interfaces/landing.interface';
+
+@Component({
+  selector: 'app-testimonials',
+  imports: [TestimonialCardComponent],
+  templateUrl: './testimonials.component.html',
+  styleUrl: './testimonials.component.scss',
+  changeDetection: ChangeDetectionStrategy.OnPush,
+})
+export class TestimonialsComponent {
+  public readonly testimonials = signal<ITestimonialItem[]>(TESTIMONIALS);
+}
+</file>
+
+<file path="src/app/layout/footer/footer.component.html">
+<footer [formGroup]="form" (ngSubmit)="onSubmit()" class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <form class="contact-form">
+        <h2 class="contact-form-title">{{ contacts().email }}</h2>
+        <input
+          formControlName="name"
+          class="input-name"
+          type="text"
+          placeholder="Your Name (Use an Alias if needed)"
+        />
+        <textarea
+          formControlName="situation"
+          class="textarea"
+          placeholder="Tell me everything. Latin letters only, min. 60 characters."
+        ></textarea>
+        @if (isSubmitted()) {
+          <p class="success">Your request has been sent! We will contact you.</p>
+        }
+        <button class="send-btn">Send sos</button>
+      </form>
+      <div class="contact-form-address">
+        <div class="address-card">
+          <h5 class="address-title">Our Office</h5>
+          <a class="address-link" [href]="contacts().locationLink" target="_blank">{{
+            contacts().address
+          }}</a>
+
+          <span class="address-path">Behind the nail salon</span>
+        </div>
+      </div>
+    </div>
+    <p class="footer-text">
+      © 2026 Medok Jesus & Associates. No warranties expressed or implied. If you're a cop, you have
+      to tell me.
+    </p>
+  </div>
+</footer>
+</file>
+
+<file path="src/app/layout/footer/footer.component.scss">
+.footer {
+  padding: 96px 0 30px 0;
+  background-color: #000;
+}
+
+.footer-grid {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.contact-form {
+  font-family: 'DM Sans', sans-serif;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-form-title {
+  font-family: 'Integral CF', sans-serif;
+
+  color: #eab308;
+  text-transform: none;
+
+  font-size: 32px;
+  line-height: 1;
+  margin-bottom: 32px;
+}
+
+.input-name {
+  width: 100%;
+  max-width: 710px;
+
+  background-color: #111114;
+  border: 1px solid #111114;
+  padding: 16px;
+  border-radius: 4px;
+  color: #ffffff;
+
+  margin-bottom: 16px;
+  transition: 0.2s ease-in;
+
+  &.ng-invalid.ng-touched {
+    border-color: #ef4444;
+  }
+  &:focus {
+    border: 1px solid #eab308;
+  }
+}
+
+.textarea {
+  width: 100%;
+  max-width: 710px;
+  height: 150px;
+
+  background-color: #111114;
+  padding: 16px;
+  border-radius: 4px;
+  color: #ffffff;
+  outline: none;
+  resize: none;
+  border: 1px solid #111114;
+  margin-bottom: 24px;
+
+  transition: 0.2s ease-in;
+
+  &.ng-invalid.ng-touched {
+    border-color: #ef4444;
+  }
+  &:focus {
+    border: 1px solid #eab308;
+  }
+}
+
+.send-btn {
+  font-family: 'Integral CF', sans-serif;
+
+  width: 100%;
+  max-width: 710px;
+
+  background-color: #eab308;
+  color: #000;
+  padding: 13px;
+  border-radius: 4px;
+  transition: 0.2s ease-in;
+  border: 2px solid #eab308;
+
+  &:hover {
+    background-color: #fff;
+    color: #eab308;
+  }
+}
+
+.contact-form-address {
+  width: 610px;
+  height: 359px;
+
+  background-image: url('/assets/images/map.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.address-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  width: 100%;
+  max-width: 250px;
+  height: 150px;
+  border: 1px solid #ccc;
+
+  background-color: #000;
+  padding: 24px;
+}
+
+.address-title {
+  font-family: 'Integral CF', sans-serif;
+  color: #ccc;
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+
+.address-link {
+  color: #ccc;
+  font-size: 14px;
+  margin-bottom: 20px;
+  &:hover {
+    color: #eab308;
+  }
+}
+
+.address-path {
+  color: #6b7280;
+  text-transform: uppercase;
+  font-size: 10px;
+}
+
+.footer-text {
+  margin-top: 80px;
+  text-align: center;
+  color: #6b7280;
+  font-size: 12px;
+}
+
+.success {
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: 14px;
+  color: green;
+}
+
+@media (max-width: 1024px) {
+  .footer {
+    padding: 72px 24px 30px;
+  }
+
+  .footer-grid {
+    flex-direction: column;
+    gap: 48px;
+    align-items: stretch;
+  }
+
+  .contact-form-title {
+    font-size: 28px;
+  }
+
+  .input-name,
+  .textarea,
+  .send-btn {
+    max-width: 100%;
+  }
+
+  .contact-form-address {
+    width: 100%;
+    height: 300px;
+  }
+}
+
+@media (max-width: 640px) {
+  .footer {
+    padding: 56px 16px 24px;
+  }
+
+  .contact-form-title {
+    font-size: 18px;
+    margin-bottom: 24px;
+  }
+
+  .input-name,
+  .textarea {
+    padding: 14px;
+    font-size: 14px;
+  }
+
+  .textarea {
+    height: 120px;
+  }
+
+  .send-btn {
+    padding: 12px;
+    font-size: 14px;
+  }
+
+  .contact-form-address {
+    height: 220px;
+  }
+
+  .address-card {
+    max-width: 200px;
+    height: auto;
+    padding: 16px;
+  }
+
+  .address-title {
+    font-size: 14px;
+  }
+
+  .address-link {
+    font-size: 12px;
+    margin-bottom: 12px;
+  }
+
+  .address-path {
+    font-size: 9px;
+  }
+
+  .footer-text {
+    margin-top: 48px;
+    font-size: 10px;
+  }
+}
+</file>
+
+<file path="src/app/layout/footer/footer.component.ts">
+import { ChangeDetectionStrategy, Component, signal } from '@angular/core';
+import { FormControl, FormGroup, ReactiveFormsModule, Validators } from '@angular/forms';
+import { CONTACT_INFO } from '../../core/constants/contact.constants';
+import { IContactData } from '../../shared/interfaces/landing.interface';
+
+@Component({
+  selector: 'app-footer',
+  imports: [ReactiveFormsModule],
+  templateUrl: './footer.component.html',
+  styleUrl: './footer.component.scss',
+  changeDetection: ChangeDetectionStrategy.OnPush,
+})
+export class FooterComponent {
+  public contacts = signal<IContactData>(CONTACT_INFO);
+  public isSubmitted = signal<boolean>(false);
+  public form = new FormGroup({
+    name: new FormControl('', [Validators.required, Validators.pattern('[a-z]*')]),
+    situation: new FormControl('', [
+      Validators.required,
+      Validators.pattern('[a-z ]*'),
+      Validators.minLength(60),
+    ]),
+  });
+
+  public onSubmit(): void {
+    if (this.form.valid) {
+      this.isSubmitted.set(true);
+      return this.form.reset();
+    }
+  }
+}
+</file>
+
+<file path="src/app/layout/header/header.component.html">
+<header class="header">
+  <div class="header-container">
+    <div class="header-right">
+      <div class="logo">BETTER CALL <span class="logo-white">MEDOK!</span></div>
+    </div>
+    <div class="header-left">
+      <nav>
+        <ul class="header-links">
+          @for (link of navLinks(); track link.label) {
+            <li>
+              <a class="header-link" [href]="link.path">
+                {{ link.label }}
+              </a>
+            </li>
+          }
+        </ul>
+      </nav>
+      <a [href]="contacts().telegram" target="_blank" class="header-btn">KILL THE RED CODE</a>
+    </div>
+  </div>
+</header>
+</file>
+
+<file path="src/app/layout/header/header.component.scss">
+.header {
+  font-family: 'Integral CF', sans-serif;
+
+  position: fixed;
+  top: 0;
+
+  background-color: rgb(10 10 12 / 0.9);
+  border-bottom: 2px solid rgb(202 138 4 / 0.3);
+  padding: 10px 0px 10px 0;
+  width: 100%;
+  z-index: 50;
+  text-transform: uppercase;
+}
+
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  max-width: 1248px;
+  padding: 0 15px;
+  margin: 0 auto;
+}
+
+.logo {
+  font-style: italic;
+  font-weight: 600;
+  font-size: 24px;
+  color: #eab308;
+}
+.logo-white {
+  color: #fff;
+}
+
+.header-left {
+  display: flex;
+  gap: 32px;
+  align-items: center;
+}
+
+.header-links {
+  display: flex;
+  gap: 32px;
+  align-items: center;
+}
+
+.header-link {
+  font-weight: 400;
+  cursor: pointer;
+  font-size: 12px;
+  color: #e5e7eb;
+  transition: 0.2s ease-in;
+}
+.header-link:hover {
+  color: #eab308;
+}
+
+.header-btn {
+  font-weight: 400;
+  font-size: 12px;
+  padding: 8px 15px;
+  color: #000;
+  background-color: #eab308;
+  border-radius: 5px;
+
+  transition: 0.2s ease-in;
+}
+.header-btn:hover {
+  background-color: #ffffffbb;
+}
+
+@media (max-width: 1280px) {
+  .header-container {
+    padding: 0 24px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .header-links {
+    gap: 16px;
+  }
+
+  .header-left {
+    gap: 16px;
+  }
+}
+
+@media (max-width: 768px) {
+  .header-left {
+    display: none;
+  }
+
+  .header-container {
+    justify-content: center;
+  }
+}
+</file>
+
+<file path="src/app/layout/header/header.component.ts">
+import { ChangeDetectionStrategy, Component, signal } from '@angular/core';
+import { RouterLink } from '@angular/router';
+import { CONTACT_INFO } from '../../core/constants/contact.constants';
+import { NAV_LINKS } from '../../core/constants/landing.data';
+import { IContactData, INavLink } from '../../shared/interfaces/landing.interface';
+
+@Component({
+  selector: 'app-header',
+  imports: [RouterLink],
+  templateUrl: './header.component.html',
+  styleUrl: './header.component.scss',
+  changeDetection: ChangeDetectionStrategy.OnPush,
+})
+export class HeaderComponent {
+  public navLinks = signal<INavLink[]>(NAV_LINKS);
+  public contacts = signal<IContactData>(CONTACT_INFO);
+}
+</file>
+
+<file path="src/app/shared/components/faq-card/faq-card.component.html">
+<div (click)="onOpened()" class="faq-card" [class.active]="isOpened()">
+  <h3 class="faq-title">{{ faqItem().question }}</h3>
+  <p class="faq-description">
+    {{ faqItem().answer }}
+  </p>
+</div>
+</file>
+
+<file path="src/app/shared/components/faq-card/faq-card.component.scss">
+.faq-card {
+  background-color: #1a1a1e;
+  padding: 24px 30px;
+  border-left: 4px solid #eab308;
+
+  width: 100%;
+  max-width: 500px;
+
+  cursor: pointer;
+  user-select: none;
+
+  display: grid;
+  grid-template-rows: auto 0fr;
+
+  transition:
+    grid-template-rows 0.3s ease,
+    background-color 0.3s ease,
+    transform 0.3s ease;
+
+  &:hover {
+    background-color: #222226;
+    transform: translateX(4px);
+  }
+
+  &.active {
+    grid-template-rows: auto 1fr;
+
+    .faq-description {
+      opacity: 1;
+    }
+  }
+}
+
+.faq-title {
+  font-family: 'Integral CF', sans-serif;
+  color: #eab308;
+  font-size: 16px;
+  text-transform: uppercase;
+
+  .active & {
+    margin-bottom: 8px;
+  }
+}
+
+.faq-description {
+  font-family: 'Satoshi', sans-serif;
+  color: #9ca3af;
+  font-size: 16px;
+  line-height: 1.5;
+  font-style: italic;
+
+  overflow: hidden;
+  margin: 0;
+
+  opacity: 0;
+  transition: opacity 0.4s ease 0.1s;
+}
+
+@media (max-width: 1024px) {
+  .faq-card {
+    max-width: 100%;
+    padding: 22px 24px;
+  }
+
+  .faq-title {
+    font-size: 15px;
+  }
+
+  .faq-description {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 640px) {
+  .faq-card {
+    padding: 18px 20px;
+  }
+
+  .faq-title {
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  .faq-description {
+    font-size: 14px;
+    line-height: 1.4;
+  }
+}
+</file>
+
+<file path="src/app/shared/components/faq-card/faq-card.component.ts">
+import { ChangeDetectionStrategy, Component, input, signal } from '@angular/core';
+import { IFaqItem } from '../../interfaces/landing.interface';
+
+@Component({
+  selector: 'app-faq-card',
+  imports: [],
+  templateUrl: './faq-card.component.html',
+  styleUrl: './faq-card.component.scss',
+  changeDetection: ChangeDetectionStrategy.OnPush,
+})
+export class FaqCardComponent {
+  public faqItem = input.required<IFaqItem>();
+  public isOpened = signal<boolean>(false);
+
+  public onOpened(): void {
+    this.isOpened.update((opened) => !opened);
+  }
+}
+</file>
+
+<file path="src/app/shared/components/service-card/service-card.component.html">
+<div class="service-card">
+  <i [class]="data().icon" class="icon-color"></i>
+  <h3 class="service-title">{{data().title}}</h3>
+  <p class="service-description">{{data().description}}</p>
+</div>
+</file>
+
+<file path="src/app/shared/components/service-card/service-card.component.scss">
+.service-card {
+  font-family: 'Montserrat', sans-serif;
+
+  width: 100%;
+  max-width: 296px;
+  height: 231px;
+  background-color: #1a1a1e;
+  padding: 32px;
+
+  border-bottom: 2px solid #ca8a04;
+
+  transition: 0.2s ease-in;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 15px -5px #eab308;
+}
+
+.icon-color {
+  color: #eab308;
+  font-size: 2.25rem;
+
+  margin-bottom: 24px;
+}
+
+.service-title {
+  color: #e5e7eb;
+  font-size: 20px;
+  margin-bottom: 16px;
+  font-weight: 700;
+}
+
+.service-description {
+  color: #6b7280;
+  font-size: 14px;
+}
+
+@media (max-width: 1024px) {
+  .service-card {
+    max-width: 100%;
+    height: auto;
+  }
+}
+
+@media (max-width: 640px) {
+  .service-card {
+    padding: 24px;
+  }
+
+  .icon-color {
+    font-size: 2rem;
+    margin-bottom: 16px;
+  }
+
+  .service-title {
+    font-size: 18px;
+  }
+
+  .service-description {
+    font-size: 13px;
+  }
+}
+</file>
+
+<file path="src/app/shared/components/service-card/service-card.component.ts">
+import { ChangeDetectionStrategy, Component, input } from '@angular/core';
+import { IServiceItem } from '../../interfaces/landing.interface';
+
+@Component({
+  selector: 'app-service-card',
+  imports: [],
+  templateUrl: './service-card.component.html',
+  styleUrl: './service-card.component.scss',
+  changeDetection: ChangeDetectionStrategy.OnPush,
+})
+export class ServiceCardComponent {
+  public data = input.required<IServiceItem>();
+}
+</file>
+
+<file path="src/app/shared/components/testimonial-card/testimonial-card.component.html">
+<div class="testimonial-card">
+  <p class="quote">"{{ testimonial().text }}"</p>
+  <div class="author-info">
+    <span class="dash">—</span>
+    <span class="author-name">{{ testimonial().author }}</span>
+  </div>
+</div>
+</file>
+
+<file path="src/app/shared/components/testimonial-card/testimonial-card.component.scss">
+.testimonial-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  width: 100%;
+  max-width: 473px;
+
+  background-color: #000;
+  padding: 32px;
+  border-top-right-radius: 24px;
+
+  min-height: 188px;
+}
+.quote {
+  font-family: 'Satoshi', sans-serif;
+  font-style: italic;
+  color: #fff;
+  font-size: 18px;
+  line-height: 28px;
+  margin-bottom: 16px;
+}
+
+.author-info {
+  font-family: 'Integral CF', sans-serif;
+
+  display: flex;
+  align-items: center;
+  gap: 5px;
+
+  text-transform: uppercase;
+  font-size: 16px;
+  color: #eab308;
+}
+
+@media (max-width: 1024px) {
+  .testimonial-card {
+    max-width: 100%;
+    min-height: auto;
+    padding: 28px;
+  }
+
+  .quote {
+    font-size: 16px;
+    line-height: 26px;
+  }
+
+  .author-info {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 640px) {
+  .testimonial-card {
+    padding: 20px;
+    border-top-right-radius: 16px;
+  }
+
+  .quote {
+    font-size: 15px;
+    line-height: 24px;
+  }
+
+  .author-info {
+    font-size: 13px;
+  }
+}
+</file>
+
+<file path="src/app/shared/components/testimonial-card/testimonial-card.component.ts">
+import { ChangeDetectionStrategy, Component, input } from '@angular/core';
+import { ITestimonialItem } from '../../interfaces/landing.interface';
+
+@Component({
+  selector: 'app-testimonial-card',
+  imports: [],
+  templateUrl: './testimonial-card.component.html',
+  styleUrl: './testimonial-card.component.scss',
+  changeDetection: ChangeDetectionStrategy.OnPush,
+})
+export class TestimonialCardComponent {
+  public testimonial = input.required<ITestimonialItem>();
+}
+</file>
+
+<file path="src/app/shared/interfaces/landing.interface.ts">
+export interface INavLink {
+  label: string;
+  path: string;
+}
+
+export interface IContactData {
+  telegram: string;
+  telegramDisplay: string;
+  address: string;
+  email: string;
+  locationLink: string;
+}
+
+export interface IServiceItem {
+  title: string;
+  icon: string;
+  description: string;
+}
+
+export interface ITestimonialItem {
+  text: string;
+  author: string;
+}
+
+export interface IFaqItem {
+  question: string;
+  answer: string;
+}
+</file>
+
+<file path=".gitignore">
+# See https://docs.github.com/get-started/getting-started-with-git/ignoring-files for more about ignoring files.
+
+# Compiled output
+/dist
+/tmp
+/out-tsc
+/bazel-out
+
+# Node
+/node_modules
+npm-debug.log
+yarn-error.log
+
+# IDEs and editors
+.idea/
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# Visual Studio Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/mcp.json
+.history/*
+
+# Miscellaneous
+/.angular/cache
+.sass-cache/
+/connect.lock
+/coverage
+/libpeerconnection.log
+testem.log
+/typings
+__screenshots__/
+
+# System files
+.DS_Store
+Thumbs.db
+</file>
+
+<file path="angular.json">
+{
+  "$schema": "./node_modules/@angular/cli/lib/config/schema.json",
+  "version": 1,
+  "cli": {
+    "packageManager": "npm",
+    "analytics": "b58cad79-37e9-4c90-b837-2bcd5ffae937"
+  },
+  "newProjectRoot": "projects",
+  "projects": {
+    "better-call-medok": {
+      "projectType": "application",
+      "schematics": {
+        "@schematics/angular:component": {
+          "style": "scss",
+          "skipTests": true,
+          "changeDetection": "OnPush",
+          "type": "component"
+        },
+        "@schematics/angular:service": {
+          "skipTests": true,
+          "type": "service"
+        },
+        "@schematics/angular:pipe": {
+          "skipTests": true,
+          "type": "pipe"
+        },
+        "@schematics/angular:directive": {
+          "skipTests": true,
+          "type": "directive"
+        }
+      },
+
+      "root": "",
+      "sourceRoot": "src",
+      "prefix": "app",
+      "architect": {
+        "build": {
+          "builder": "@angular/build:application",
+          "options": {
+            "browser": "src/main.ts",
+            "tsConfig": "tsconfig.app.json",
+            "inlineStyleLanguage": "scss",
+            "assets": [
+              {
+                "glob": "**/*",
+                "input": "public"
+              }
+            ],
+            "styles": ["src/styles.scss"],
+            "server": "src/main.server.ts",
+            "outputMode": "server",
+            "ssr": {
+              "entry": "src/server.ts"
+            }
+          },
+          "configurations": {
+            "production": {
+              "budgets": [
+                {
+                  "type": "initial",
+                  "maximumWarning": "500kB",
+                  "maximumError": "1MB"
+                },
+                {
+                  "type": "anyComponentStyle",
+                  "maximumWarning": "4kB",
+                  "maximumError": "8kB"
+                }
+              ],
+              "outputHashing": "all"
+            },
+            "development": {
+              "optimization": false,
+              "extractLicenses": false,
+              "sourceMap": true
+            }
+          },
+          "defaultConfiguration": "production"
+        },
+        "serve": {
+          "builder": "@angular/build:dev-server",
+          "configurations": {
+            "production": {
+              "buildTarget": "better-call-medok:build:production"
+            },
+            "development": {
+              "buildTarget": "better-call-medok:build:development"
+            }
+          },
+          "defaultConfiguration": "development"
+        },
+        "test": {
+          "builder": "@angular/build:unit-test"
+        }
+      }
+    }
+  }
+}
+</file>
+
+<file path="package.json">
+{
+  "name": "better-call-medok",
+  "version": "0.0.0",
+  "scripts": {
+    "ng": "ng",
+    "start": "ng serve",
+    "build": "ng build",
+    "watch": "ng build --watch --configuration development",
+    "test": "ng test",
+    "serve:ssr:better-call-medok": "node dist/better-call-medok/server/server.mjs"
+  },
+  "prettier": {
+    "printWidth": 100,
+    "singleQuote": true,
+    "overrides": [
+      {
+        "files": "*.html",
+        "options": {
+          "parser": "angular"
+        }
+      }
+    ]
+  },
+  "private": true,
+  "packageManager": "npm@11.10.0",
+  "dependencies": {
+    "@angular/common": "^21.1.0",
+    "@angular/compiler": "^21.1.0",
+    "@angular/core": "^21.1.0",
+    "@angular/forms": "^21.1.0",
+    "@angular/platform-browser": "^21.1.0",
+    "@angular/platform-server": "^21.1.0",
+    "@angular/router": "^21.1.0",
+    "@angular/ssr": "^21.1.1",
+    "express": "^5.1.0",
+    "rxjs": "~7.8.0",
+    "tslib": "^2.3.0"
+  },
+  "devDependencies": {
+    "@angular/build": "^21.1.1",
+    "@angular/cli": "^21.1.1",
+    "@angular/compiler-cli": "^21.1.0",
+    "@types/express": "^5.0.1",
+    "@types/node": "^20.17.19",
+    "@typescript-eslint/eslint-plugin": "^8.58.0",
+    "@typescript-eslint/parser": "^8.58.0",
+    "eslint": "^10.2.0",
+    "jsdom": "^27.1.0",
+    "typescript": "~5.9.2",
+    "vitest": "^4.0.8"
+  }
+}
+</file>
+
+<file path="README.md">
+# BetterCallMedok
+
+This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.1.1.
+
+## Development server
+
+To start a local development server, run:
+
+```bash
+ng serve
+```
+
+Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+
+## Code scaffolding
+
+Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+
+```bash
+ng generate component component-name
+```
+
+For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+
+```bash
+ng generate --help
+```
+
+## Building
+
+To build the project run:
+
+```bash
+ng build
+```
+
+This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+
+## Running unit tests
+
+To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+
+```bash
+ng test
+```
+
+## Running end-to-end tests
+
+For end-to-end (e2e) testing, run:
+
+```bash
+ng e2e
+```
+
+Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+
+## Additional Resources
+
+For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+</file>
+
+<file path="src/app/app.config.server.ts">
+import { ApplicationConfig, mergeApplicationConfig } from '@angular/core';
+import { provideServerRendering, withRoutes } from '@angular/ssr';
+import { appConfig } from './app.config';
+import { serverRoutes } from './app.routes.server';
+
+const serverConfig: ApplicationConfig = {
+  providers: [provideServerRendering(withRoutes(serverRoutes))],
+};
+
+export const config = mergeApplicationConfig(appConfig, serverConfig);
+</file>
+
+<file path="src/app/app.config.ts">
+import { ApplicationConfig, provideBrowserGlobalErrorListeners } from '@angular/core';
+import { provideRouter } from '@angular/router';
+
+import { provideClientHydration, withEventReplay } from '@angular/platform-browser';
+import { routes } from './app.routes';
+
+export const appConfig: ApplicationConfig = {
+  providers: [
+    provideBrowserGlobalErrorListeners(),
+    provideRouter(routes),
+    provideClientHydration(withEventReplay()),
+  ],
+};
+</file>
+
+<file path="src/app/app.html">
+<app-header />
+<main>
+  <app-hero />
+  <app-about />
+  <app-practice-areas />
+  <app-testimonials />
+  <app-faq />
+</main>
+<app-footer />
+</file>
+
+<file path="src/app/app.routes.server.ts">
+import { RenderMode, ServerRoute } from '@angular/ssr';
+
+export const serverRoutes: ServerRoute[] = [
+  {
+    path: '**',
+    renderMode: RenderMode.Prerender
+  }
+];
+</file>
+
+<file path="src/app/app.routes.ts">
+import { Routes } from '@angular/router';
+
+export const routes: Routes = [];
+</file>
+
+<file path="src/app/app.scss">
+
+</file>
+
+<file path="src/app/app.spec.ts">
+import { TestBed } from '@angular/core/testing';
+import { App } from './app';
+
+describe('App', () => {
+  beforeEach(async () => {
+    await TestBed.configureTestingModule({
+      imports: [App],
+    }).compileComponents();
+  });
+
+  it('should create the app', () => {
+    const fixture = TestBed.createComponent(App);
+    const app = fixture.componentInstance;
+    expect(app).toBeTruthy();
+  });
+
+  it('should render title', async () => {
+    const fixture = TestBed.createComponent(App);
+    await fixture.whenStable();
+    const compiled = fixture.nativeElement as HTMLElement;
+    expect(compiled.querySelector('h1')?.textContent).toContain('Hello, better-call-medok');
+  });
+});
+</file>
+
+<file path="src/app/app.ts">
+import { Component, signal } from '@angular/core';
+import { RouterOutlet } from '@angular/router';
+import { HeaderComponent } from "./layout/header/header.component";
+import { HeroComponent } from "./features/hero/hero.component";
+import { AboutComponent } from "./features/about/about.component";
+import { PracticeAreasComponent } from "./features/practice-areas/practice-areas.component";
+import { TestimonialsComponent } from "./features/testimonials/testimonials.component";
+import { FaqComponent } from "./features/faq/faq.component";
+import { FooterComponent } from "./layout/footer/footer.component";
+
+@Component({
+  selector: 'app-root',
+  imports: [RouterOutlet, HeaderComponent, HeroComponent, AboutComponent, PracticeAreasComponent, TestimonialsComponent, FaqComponent, FooterComponent],
+  templateUrl: './app.html',
+  styleUrl: './app.scss',
+})
+export class App {
+  protected readonly title = signal('better-call-medok');
+}
+</file>
+
+<file path="src/index.html">
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Better Call Medok</title>
+    <base href="/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" type="image/x-icon" href="favicon.ico" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <app-root></app-root>
+  </body>
+</html>
+</file>
+
+<file path="src/main.server.ts">
+import { BootstrapContext, bootstrapApplication } from '@angular/platform-browser';
+import { App } from './app/app';
+import { config } from './app/app.config.server';
+
+const bootstrap = (context: BootstrapContext) =>
+    bootstrapApplication(App, config, context);
+
+export default bootstrap;
+</file>
+
+<file path="src/main.ts">
+import { bootstrapApplication } from '@angular/platform-browser';
+import { appConfig } from './app/app.config';
+import { App } from './app/app';
+
+bootstrapApplication(App, appConfig)
+  .catch((err) => console.error(err));
+</file>
+
+<file path="src/server.ts">
+import {
+  AngularNodeAppEngine,
+  createNodeRequestHandler,
+  isMainModule,
+  writeResponseToNodeResponse,
+} from '@angular/ssr/node';
+import express from 'express';
+import { join } from 'node:path';
+
+const browserDistFolder = join(import.meta.dirname, '../browser');
+
+const app = express();
+const angularApp = new AngularNodeAppEngine();
+
+/**
+ * Example Express Rest API endpoints can be defined here.
+ * Uncomment and define endpoints as necessary.
+ *
+ * Example:
+ * ```ts
+ * app.get('/api/{*splat}', (req, res) => {
+ *   // Handle API request
+ * });
+ * ```
+ */
+
+/**
+ * Serve static files from /browser
+ */
+app.use(
+  express.static(browserDistFolder, {
+    maxAge: '1y',
+    index: false,
+    redirect: false,
+  }),
+);
+
+/**
+ * Handle all other requests by rendering the Angular application.
+ */
+app.use((req, res, next) => {
+  angularApp
+    .handle(req)
+    .then((response) =>
+      response ? writeResponseToNodeResponse(response, res) : next(),
+    )
+    .catch(next);
+});
+
+/**
+ * Start the server if this module is the main entry point, or it is ran via PM2.
+ * The server listens on the port defined by the `PORT` environment variable, or defaults to 4000.
+ */
+if (isMainModule(import.meta.url) || process.env['pm_id']) {
+  const port = process.env['PORT'] || 4000;
+  app.listen(port, (error) => {
+    if (error) {
+      throw error;
+    }
+
+    console.log(`Node Express server listening on http://localhost:${port}`);
+  });
+}
+
+/**
+ * Request handler used by the Angular CLI (for dev-server and during build) or Firebase Cloud Functions.
+ */
+export const reqHandler = createNodeRequestHandler(app);
+</file>
+
+<file path="src/styles.scss">
+/* You can add global styles to this file, and also import other style files */
+@use './reset';
+@use './fonts';
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #000;
+  color: #fff;
+  // height: 3000px;
+}
+
+:target {
+  scroll-margin-top: 80px;
+}
+
+.container {
+  max-width: 1248px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+</file>
+
+<file path="tsconfig.app.json">
+/* To learn more about Typescript configuration file: https://www.typescriptlang.org/docs/handbook/tsconfig-json.html. */
+/* To learn more about Angular compiler options: https://angular.dev/reference/configs/angular-compiler-options. */
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "outDir": "./out-tsc/app",
+    "types": [
+      "node"
+    ]
+  },
+  "include": [
+    "src/**/*.ts"
+  ],
+  "exclude": [
+    "src/**/*.spec.ts"
+  ]
+}
+</file>
+
+<file path="tsconfig.json">
+/* To learn more about Typescript configuration file: https://www.typescriptlang.org/docs/handbook/tsconfig-json.html. */
+/* To learn more about Angular compiler options: https://angular.dev/reference/configs/angular-compiler-options. */
+{
+  "compileOnSave": false,
+  "compilerOptions": {
+    "strict": true,
+    "noImplicitOverride": true,
+    "noPropertyAccessFromIndexSignature": true,
+    "noImplicitReturns": true,
+    "noFallthroughCasesInSwitch": true,
+    "skipLibCheck": true,
+    "isolatedModules": true,
+    "experimentalDecorators": true,
+    "importHelpers": true,
+    "target": "ES2022",
+    "module": "preserve"
+  },
+  "angularCompilerOptions": {
+    "enableI18nLegacyMessageIdFormat": false,
+    "strictInjectionParameters": true,
+    "strictInputAccessModifiers": true,
+    "strictTemplates": true
+  },
+  "files": [],
+  "references": [
+    {
+      "path": "./tsconfig.app.json"
+    },
+    {
+      "path": "./tsconfig.spec.json"
+    }
+  ]
+}
+</file>
+
+<file path="tsconfig.spec.json">
+/* To learn more about Typescript configuration file: https://www.typescriptlang.org/docs/handbook/tsconfig-json.html. */
+/* To learn more about Angular compiler options: https://angular.dev/reference/configs/angular-compiler-options. */
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "outDir": "./out-tsc/spec",
+    "types": [
+      "vitest/globals"
+    ]
+  },
+  "include": [
+    "src/**/*.d.ts",
+    "src/**/*.spec.ts"
+  ]
+}
+</file>
+
+</files>

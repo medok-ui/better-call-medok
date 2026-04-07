@@ -1,0 +1,11 @@
+<section id="faq" class="faq-section">
+  <div class="container">
+    <h2 class="faq-title">Ask the <span class="faq-title-yellow">Expert</span></h2>
+
+    <div class="faq-card-grid">
+      @for (faqItem of faqItems(); track faqItem) {
+        <app-faq-card [faqItem]="faqItem" />
+      }
+    </div>
+  </div>
+</section>

@@ -1,0 +1,6 @@
+<div (click)="onOpened()" class="faq-card" [class.active]="isOpened()">
+  <h3 class="faq-title">{{ faqItem().question }}</h3>
+  <p class="faq-description">
+    {{ faqItem().answer }}
+  </p>
+</div>

@@ -1,59 +1,165 @@
-# BetterCallMedok
+# 🧑‍⚖️ Better Call Medok
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.1.1.
+> _"I don't follow the documentation. I make the documentation follow ME."_
 
-## Development server
+A personal freelance landing page built with **Angular 21**, styled as a parody of _Better Call Saul_ — because every great front-end developer deserves their own cinematic intro.
 
-To start a local development server, run:
+🔗 **Live site:** [better-call-medok.web.app](https://better-call-medok.web.app)
+
+---
+
+## 📸 Overview
+
+**Better Call Medok** is a single-page portfolio/landing site that positions a front-end developer as the shadiest, most brilliant fixer in the business. The humor runs throughout:
+
+- Services named _Code Laundering_ and _DUI (Design Under Influence)_
+- Fake testimonials from Breaking Bad characters
+- A FAQ section that answers in character
+- Legal-sounding fine print in the footer
+
+---
+
+## 🛠 Tech Stack
+
+| Layer     | Technology                         |
+| --------- | ---------------------------------- |
+| Framework | Angular 21 (standalone components) |
+| Rendering | SSR via `@angular/ssr` + Express   |
+| Styling   | SCSS + custom web fonts            |
+| State     | Angular Signals                    |
+| Forms     | Reactive Forms                     |
+| Hosting   | Firebase Hosting                   |
+| Linting   | ESLint + `@typescript-eslint`      |
+
+---
+
+## 📁 Project Structure
+
+```
+src/
+├── app/
+│   ├── core/
+│   │   └── constants/          # Nav links, services, testimonials, FAQ data
+│   ├── features/
+│   │   ├── hero/               # Full-screen hero section
+│   │   ├── about/              # About the "lawyer" section
+│   │   ├── practice-areas/     # Services / specialties
+│   │   ├── testimonials/       # Client quotes
+│   │   └── faq/                # Accordion FAQ
+│   ├── layout/
+│   │   ├── header/             # Fixed navigation header
+│   │   └── footer/             # Contact form + map
+│   └── shared/
+│       ├── components/         # Reusable card components
+│       └── interfaces/         # TypeScript interfaces
+├── _fonts.scss                 # Custom font-face declarations
+├── _reset.scss                 # CSS reset
+└── styles.scss                 # Global styles
+```
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js 20+
+- npm 11+
+- Angular CLI 21
+
+### Installation
 
 ```bash
+git clone https://github.com/your-username/better-call-medok.git
+cd better-call-medok
+npm install
+```
+
+### Development Server
+
+```bash
+npm start
+# or
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Open [http://localhost:4200](http://localhost:4200) in your browser. The app reloads automatically on file changes.
 
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+### Production Build
 
 ```bash
-ng generate component component-name
+npm run build
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+Build artifacts are output to `dist/better-call-medok/`.
+
+### SSR Server
 
 ```bash
-ng generate --help
+npm run serve:ssr:better-call-medok
+# Listens on http://localhost:4000
 ```
 
-## Building
-
-To build the project run:
+### Run Tests
 
 ```bash
-ng build
+npm test
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+Uses [Vitest](https://vitest.dev/) as the test runner.
 
-## Running unit tests
+---
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+## 🔧 Configuration
+
+Contact details and copy are centralized in two files:
+
+- `src/app/core/constants/contact.constants.ts` — Telegram, email, address, map link
+- `src/app/core/constants/landing.data.ts` — Nav links, services, testimonials, FAQ items
+
+---
+
+## 📦 Deployment
+
+The project deploys to **Firebase Hosting**.
 
 ```bash
-ng test
+# Build first
+npm run build
+
+# Deploy
+firebase deploy
 ```
 
-## Running end-to-end tests
+Firebase config is in `firebase.json` and `.firebaserc`.
 
-For end-to-end (e2e) testing, run:
+---
 
-```bash
-ng e2e
-```
+## 🎨 Fonts
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+| Font        | Weight             | Usage             |
+| ----------- | ------------------ | ----------------- |
+| Integral CF | 700                | Headings, logo    |
+| Satoshi     | 500                | Body text, quotes |
+| DM Sans     | 400                | Form fields       |
+| Montserrat  | 500 / 600 / italic | Service cards     |
 
-## Additional Resources
+All fonts are self-hosted as `.woff2` in `public/assets/fonts/`.
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+---
+
+## 📐 Code Style
+
+- **OnPush** change detection on all components
+- **Signals** for local component state
+- **Standalone components** (no NgModules)
+- **Explicit access modifiers** enforced via ESLint
+- **Explicit return types** required on all functions
+- Single quotes, 2-space indentation
+
+---
+
+## 📄 License
+
+© 2026 Medok Jesus & Associates. No warranties expressed or implied.  
+_If you're a cop, you have to tell me._
