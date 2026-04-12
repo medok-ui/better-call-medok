@@ -1,7 +1,7 @@
-<footer [formGroup]="form" (ngSubmit)="onSubmit()" class="footer">
+<footer class="footer">
   <div class="container">
     <div class="footer-grid">
-      <form class="contact-form">
+      <form [formGroup]="form" (ngSubmit)="onSubmit()" class="contact-form">
         <h2 class="contact-form-title">{{ contacts().email }}</h2>
         <input
           formControlName="name"

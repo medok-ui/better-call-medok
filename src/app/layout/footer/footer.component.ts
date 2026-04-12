@@ -14,10 +14,10 @@ export class FooterComponent {
   public contacts = signal<IContactData>(CONTACT_INFO);
   public isSubmitted = signal<boolean>(false);
   public form = new FormGroup({
-    name: new FormControl('', [Validators.required, Validators.pattern('[a-z]*')]),
+    name: new FormControl('', [Validators.required, Validators.pattern('[a-zA-Z ]*')]),
     situation: new FormControl('', [
       Validators.required,
-      Validators.pattern('[a-z ]*'),
+      Validators.pattern('[a-zA-Z0-9 ]*'),
       Validators.minLength(60),
     ]),
   });
