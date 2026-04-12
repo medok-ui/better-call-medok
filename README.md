@@ -4,7 +4,7 @@
 
 A personal freelance landing page built with **Angular 21**, styled as a parody of _Better Call Saul_ — because every great front-end developer deserves their own cinematic intro.
 
-🔗 **Live site:** [better-call-medok.web.app](https://better-call-medok.web.app)
+🔗 **Live site:** [better-call-medok.vercel.app](https://better-call-medok.vercel.app/)
 
 ---
 
@@ -28,7 +28,7 @@ A personal freelance landing page built with **Angular 21**, styled as a parody 
 | Styling   | SCSS + custom web fonts            |
 | State     | Angular Signals                    |
 | Forms     | Reactive Forms                     |
-| Hosting   | Firebase Hosting                   |
+| Hosting   | Vercel                             |
 | Linting   | ESLint + `@typescript-eslint`      |
 
 ---
@@ -121,17 +121,17 @@ Contact details and copy are centralized in two files:
 
 ## 📦 Deployment
 
-The project deploys to **Firebase Hosting**.
+The project is deployed to **Vercel**.
 
 ```bash
-# Build first
-npm run build
+# Install Vercel CLI
+npm install -g vercel
 
 # Deploy
-firebase deploy
+vercel
 ```
 
-Firebase config is in `firebase.json` and `.firebaserc`.
+Or simply push to your connected GitHub repository — Vercel will build and deploy automatically.
 
 ---
 
