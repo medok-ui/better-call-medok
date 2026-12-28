@@ -1,165 +1,133 @@
-# 🧑‍⚖️ Better Call Medok
+# Better Call Medok
 
-> _"I don't follow the documentation. I make the documentation follow ME."_
+> «Я не следую документации. Я заставляю документацию следовать за МНОЙ.»
 
-A personal freelance landing page built with **Angular 21**, styled as a parody of _Better Call Saul_ — because every great front-end developer deserves their own cinematic intro.
+Личный сайт-портфолио фронтенд-разработчика на **Angular 21**, выполненный в стилистике сериала «Лучше звоните Солу» (*Better Call Saul*).
 
-🔗 **Live site:** [better-call-medok.vercel.app](https://better-call-medok.vercel.app/)
-
----
-
-## 📸 Overview
-
-**Better Call Medok** is a single-page portfolio/landing site that positions a front-end developer as the shadiest, most brilliant fixer in the business. The humor runs throughout:
-
-- Services named _Code Laundering_ and _DUI (Design Under Influence)_
-- Fake testimonials from Breaking Bad characters
-- A FAQ section that answers in character
-- Legal-sounding fine print in the footer
+**Сайт:** https://better-call-medok.vercel.app/
 
 ---
 
-## 🛠 Tech Stack
+## О проекте
 
-| Layer     | Technology                         |
-| --------- | ---------------------------------- |
-| Framework | Angular 21 (standalone components) |
-| Rendering | SSR via `@angular/ssr` + Express   |
-| Styling   | SCSS + custom web fonts            |
-| State     | Angular Signals                    |
-| Forms     | Reactive Forms                     |
-| Hosting   | Vercel                             |
-| Linting   | ESLint + `@typescript-eslint`      |
+Одностраничный лендинг с ироничной подачей в духе адвокатской конторы Сола Гудмана:
+
+- **Hero** — главный экран с брендом `BETTER CALL MEDOK!` и быстрой ссылкой на Telegram.
+- **Обо мне** — короткое представление разработчика и цитата.
+- **Услуги** — карточки специализаций («Отмывание кода», «Защита от багов», «Дизайн под градусом», «Пиар-трюки»).
+- **Отзывы** — шуточные отзывы от персонажей *Breaking Bad* и *Better Call Saul*.
+- **FAQ** — интерактивный аккордеон с ответами на частые вопросы.
+- **Футер** — форма обратной связи с валидацией и карточка офиса со ссылкой на карту.
 
 ---
 
-## 📁 Project Structure
+## Стек технологий
 
-```
+| Слой | Технология |
+| --- | --- |
+| Фреймворк | Angular 21 (standalone-компоненты) |
+| Рендеринг | SSR (`@angular/ssr` + Express) |
+| Стили | SCSS + локальные и Google-шрифты |
+| Состояние | Angular Signals |
+| Формы | Reactive Forms |
+| Тестирование | Vitest |
+| Линтинг | ESLint + `@typescript-eslint` |
+| Хостинг | Vercel |
+
+---
+
+## Структура проекта
+
+```text
 src/
 ├── app/
 │   ├── core/
-│   │   └── constants/          # Nav links, services, testimonials, FAQ data
+│   │   └── constants/          # Контакты, навигация, услуги, отзывы и FAQ
 │   ├── features/
-│   │   ├── hero/               # Full-screen hero section
-│   │   ├── about/              # About the "lawyer" section
-│   │   ├── practice-areas/     # Services / specialties
-│   │   ├── testimonials/       # Client quotes
-│   │   └── faq/                # Accordion FAQ
+│   │   ├── hero/               # Главный экран
+│   │   ├── about/              # Блок «Обо мне»
+│   │   ├── practice-areas/     # Карточки услуг
+│   │   ├── testimonials/       # Отзывы клиентов
+│   │   └── faq/                # Аккордеон с вопросами и ответами
 │   ├── layout/
-│   │   ├── header/             # Fixed navigation header
-│   │   └── footer/             # Contact form + map
+│   │   ├── header/             # Фиксированная шапка с навигацией
+│   │   └── footer/             # Форма обратной связи и блок с адресом
 │   └── shared/
-│       ├── components/         # Reusable card components
-│       └── interfaces/         # TypeScript interfaces
-├── _fonts.scss                 # Custom font-face declarations
-├── _reset.scss                 # CSS reset
-└── styles.scss                 # Global styles
+│       ├── components/         # Переиспользуемые карточки (service, testimonial, faq)
+│       └── interfaces/         # TypeScript-интерфейсы
+├── _fonts.scss                 # Подключение локальных шрифтов
+├── _reset.scss                 # Сброс стилей
+└── styles.scss                 # Глобальные стили
 ```
 
 ---
 
-## 🚀 Getting Started
+## Локальный запуск
 
-### Prerequisites
+### Требования
 
 - Node.js 20+
 - npm 11+
-- Angular CLI 21
 
-### Installation
+### Установка зависимостей
 
 ```bash
-git clone https://github.com/your-username/better-call-medok.git
+git clone https://github.com/medok-ui/better-call-medok.git
 cd better-call-medok
 npm install
 ```
 
-### Development Server
+### Основные команды
 
 ```bash
+# Режим разработки (http://localhost:4200)
 npm start
-# or
-ng serve
-```
 
-Open [http://localhost:4200](http://localhost:4200) in your browser. The app reloads automatically on file changes.
-
-### Production Build
-
-```bash
+# Продакшен-сборка (результат в dist/better-call-medok/)
 npm run build
-```
 
-Build artifacts are output to `dist/better-call-medok/`.
-
-### SSR Server
-
-```bash
+# Запуск SSR-сервера (http://localhost:4000)
 npm run serve:ssr:better-call-medok
-# Listens on http://localhost:4000
-```
 
-### Run Tests
-
-```bash
+# Запуск тестов (Vitest)
 npm test
 ```
 
-Uses [Vitest](https://vitest.dev/) as the test runner.
+---
+
+## Настройка контента
+
+Все тексты и контактные данные вынесены в два файла:
+
+- `src/app/core/constants/contact.constants.ts` — Telegram, email, адрес и ссылка на карту.
+- `src/app/core/constants/landing.data.ts` — пункты меню, услуги, отзывы и вопросы FAQ.
 
 ---
 
-## 🔧 Configuration
+## Шрифты
 
-Contact details and copy are centralized in two files:
-
-- `src/app/core/constants/contact.constants.ts` — Telegram, email, address, map link
-- `src/app/core/constants/landing.data.ts` — Nav links, services, testimonials, FAQ items
+- **Integral CF**, **Satoshi**, **DM Sans**, **Montserrat** — локально в `public/assets/fonts/` (`.woff2`).
+- **Montserrat** (400–800, включая курсив) дополнительно подключён через Google Fonts в `src/index.html` как кириллический фолбэк для шрифтов без поддержки кириллицы.
 
 ---
 
-## 📦 Deployment
+## Деплой
 
-The project is deployed to **Vercel**.
-
-```bash
-# Install Vercel CLI
-npm install -g vercel
-
-# Deploy
-vercel
-```
-
-Or simply push to your connected GitHub repository — Vercel will build and deploy automatically.
+Проект подключён к **Vercel** — каждый пуш или мерж в `main` автоматически собирает и публикует обновлённую версию сайта.
 
 ---
 
-## 🎨 Fonts
+## Изменения, выполненные с помощью ИИ
 
-| Font        | Weight             | Usage             |
-| ----------- | ------------------ | ----------------- |
-| Integral CF | 700                | Headings, logo    |
-| Satoshi     | 500                | Body text, quotes |
-| DM Sans     | 400                | Form fields       |
-| Montserrat  | 500 / 600 / italic | Service cards     |
+Ниже честно указано, какая часть работы в этом репозитории была выполнена ИИ-ассистентом (**Antigravity**):
 
-All fonts are self-hosted as `.woff2` in `public/assets/fonts/`.
+1. **Перевод сайта на русский язык** — переведены все разделы интерфейса, навигация, услуги, отзывы, FAQ, футер и адрес с сохранением ироничного стиля оригинала и бренда `BETTER CALL MEDOK!` на английском; обновлены `<html lang="ru">` и русская типографика.
+2. **Поддержка кириллицы в шрифтах и стилях** — подключён кириллический `Montserrat` через Google Fonts, добавлены фолбэки во всех SCSS-компонентах (чтобы текст не падал в системные шрифты вроде Times New Roman), а у карточек услуг фиксированная высота заменена на `min-height`.
+3. **Улучшение валидации формы в футере** — убрано устаревшее ограничение на ввод только латиницы (`[a-zA-Z0-9 ]*`), добавлены кастомные валидаторы с обрезкой пробелов (`trimmedRequired`, `trimmedMinLength`), поддержка кириллицы/латиницы/знаков препинания и понятные сообщения об ошибках под полями.
+4. **Обновление `README.md`** — переписана документация на русский язык в более понятном виде и без эмодзи.
 
 ---
 
-## 📐 Code Style
+## Лицензия
 
-- **OnPush** change detection on all components
-- **Signals** for local component state
-- **Standalone components** (no NgModules)
-- **Explicit access modifiers** enforced via ESLint
-- **Explicit return types** required on all functions
-- Single quotes, 2-space indentation
-
----
-
-## 📄 License
-
-© 2026 Medok Jesus & Associates. No warranties expressed or implied.  
-_If you're a cop, you have to tell me._
+© 2026 Medok Jesus & Associates. Никаких явных или подразумеваемых гарантий. Если вы из полиции — вы обязаны мне сказать.
