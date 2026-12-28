@@ -13,7 +13,7 @@
   min-height: 188px;
 }
 .quote {
-  font-family: 'Satoshi', sans-serif;
+  font-family: 'Satoshi', 'Montserrat', sans-serif;
   font-style: italic;
   color: #fff;
   font-size: 18px;
@@ -22,7 +22,8 @@
 }
 
 .author-info {
-  font-family: 'Integral CF', sans-serif;
+  font-family: 'Integral CF', 'Montserrat', sans-serif;
+  font-weight: 700;
 
   display: flex;
   align-items: center;

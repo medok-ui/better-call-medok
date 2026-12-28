@@ -1,38 +1,68 @@
 <footer class="footer">
   <div class="container">
     <div class="footer-grid">
-      <form [formGroup]="form" (ngSubmit)="onSubmit()" class="contact-form">
+      <form [formGroup]="form" (ngSubmit)="onSubmit()" class="contact-form" novalidate>
         <h2 class="contact-form-title">{{ contacts().email }}</h2>
-        <input
-          formControlName="name"
-          class="input-name"
-          type="text"
-          placeholder="Your Name (Use an Alias if needed)"
-        />
-        <textarea
-          formControlName="situation"
-          class="textarea"
-          placeholder="Tell me everything. Latin letters only, min. 60 characters."
-        ></textarea>
+        <div class="field-group">
+          <input
+            formControlName="name"
+            (input)="onInput()"
+            class="input-name"
+            type="text"
+            placeholder="Ваше имя (можно псевдоним)"
+          />
+          @if (nameControl.touched && nameControl.invalid) {
+            <p class="error-text">
+              @if (nameControl.hasError('required')) {
+                Представьтесь, пожалуйста (хотя бы псевдоним).
+              } @else if (nameControl.hasError('minlength')) {
+                Имя должно быть не короче 2 символов.
+              } @else if (nameControl.hasError('maxlength')) {
+                Имя слишком длинное (максимум 60 символов).
+              } @else if (nameControl.hasError('pattern')) {
+                Используйте буквы, цифры, пробелы или дефис.
+              }
+            </p>
+          }
+        </div>
+        <div class="field-group">
+          <textarea
+            formControlName="situation"
+            (input)="onInput()"
+            class="textarea"
+            placeholder="Расскажите всё как есть (минимум 20 символов)."
+          ></textarea>
+          @if (situationControl.touched && situationControl.invalid) {
+            <p class="error-text">
+              @if (situationControl.hasError('required')) {
+                Опишите вашу задачу или проблему.
+              } @else if (situationControl.hasError('minlength')) {
+                Нужно чуть подробнее — минимум 20 символов.
+              } @else if (situationControl.hasError('maxlength')) {
+                Слишком длинное сообщение (максимум 2000 символов).
+              }
+            </p>
+          }
+        </div>
         @if (isSubmitted()) {
-          <p class="success">Your request has been sent! We will contact you.</p>
+          <p class="success">Заявка отправлена! Скоро выйду на связь.</p>
         }
-        <button class="send-btn">Send sos</button>
+        <button type="submit" class="send-btn">Отправить SOS</button>
       </form>
       <div class="contact-form-address">
         <div class="address-card">
-          <h5 class="address-title">Our Office</h5>
+          <h5 class="address-title">Наш офис</h5>
           <a class="address-link" [href]="contacts().locationLink" target="_blank">{{
             contacts().address
           }}</a>
 
-          <span class="address-path">Behind the nail salon</span>
+          <span class="address-path">За маникюрным салоном</span>
         </div>
       </div>
     </div>
     <p class="footer-text">
-      © 2026 Medok Jesus & Associates. No warranties expressed or implied. If you're a cop, you have
-      to tell me.
+      © 2026 Medok Jesus & Associates. Никаких явных или подразумеваемых гарантий. Если вы из
+      полиции — вы обязаны мне сказать.
     </p>
   </div>
 </footer>

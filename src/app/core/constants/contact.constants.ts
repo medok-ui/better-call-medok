@@ -4,7 +4,7 @@ export const CONTACT_INFO: IContactData = {
   telegram: 'https://t.me/MedokDev',
   telegramDisplay: 'MedokDev',
 
-  address: 'Saransk, Mordovia, 430005',
+  address: 'г. Саранск, Мордовия, 430005',
 
   email: 'jesusmedok@gmail.com',
 

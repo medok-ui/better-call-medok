@@ -1,5 +1,5 @@
 .hero-section {
-  font-family: 'Integral CF', sans-serif;
+  font-family: 'Integral CF', 'Montserrat', sans-serif;
 
   background:
     linear-gradient(
@@ -41,11 +41,12 @@
 }
 
 .hero-subtitle {
-  font-family: 'Satoshi', serif;
+  font-family: 'Satoshi', 'Montserrat', sans-serif;
   text-transform: uppercase;
   color: #fef9c3;
   font-weight: 600;
   font-size: 24px;
+  text-align: center;
   margin-bottom: 32px;
 }
 
